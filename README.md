@@ -6,6 +6,8 @@ Two notebooks answer these questions on one full day of Polymarket 5- and 15-min
 
 The lag measurement also has a [short write-up on keydata.shop](https://keydata.shop/research/polymarket-binance-lag).
 
+The newest 30 days of the same markets are free as 10-second bars: ask them from Claude, Cursor or any MCP client through the [free keydata MCP server](https://keydata.shop/ai), or [download the files](https://keydata.shop/free/btc-5m).
+
 ## Findings
 
 All numbers describe one day, 2026-10-20: 2,304 markets across BTC, ETH, SOL, XRP, DOGE and BNB.
