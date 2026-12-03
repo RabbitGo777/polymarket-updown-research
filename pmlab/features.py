@@ -50,7 +50,7 @@ def oracle_features(frame, oracle):
 def build_features(coin, tf="5m", step=5):
     """One row per `step` seconds per market, on the Up token."""
     pm = load_polymarket(coin, tf, PM_COLUMNS)
-    pm = pm[(pm["outcome"] == "Up") & pm["winning_outcome"].notna()]
+    pm = pm[(pm["outcome"] == "Up") & pm["winning_outcome"].notna() & pm["mid_close"].notna()]
     pm = pm.sort_values("ts", ignore_index=True)
     cex = exchange_features(load_exchange(coin, columns=CEX_COLUMNS))
 
